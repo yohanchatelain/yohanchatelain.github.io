@@ -4,52 +4,55 @@ permalink: /research
 layout: page
 nav_title: "Research"
 description: "Publications by Yohan Chatelain on numerical variability, floating-point analysis, deep learning, and reproducible neuroimaging."
-last_modified_at: "2026-12-08"
+last_modified_at: "2026-12-10"
 ---
 
 
 ## Peer-reviewed publications in journals
 
-1. **[Numerical variability of functional MRI graph measures](https://doi.org/10.1371/journal.pone.0363667)** \\
+1. **[Enhancing Reproducibility in Medical Imaging Research with the Virtual Imaging Platform](https://doi.org/10.5334/dsj-2026-044)** \\
+Sorina Camarasu-Pop, Axel Bonnet, **Yohan Chatelain**, Hippolyte Blot, Ethaniel Billon, Frédéric Cervenansky, Alexandre Cornier, Emmanuel Medernach, Jérôme Pansanel, Gaël Vila, Hélène Ratiney, Tristan Glatard. *Data Science Journal 25(1), article 44 (2026).* \\
+   <cite-o-meter doi="10.5334/dsj-2026-044" layout="badge" lazy="true"></cite-o-meter>
+2. **[Numerical variability of functional MRI graph measures](https://doi.org/10.1371/journal.pone.0363667)** \\
 Mina Alizadeh, **Yohan Chatelain**, Gregory Kiar, Tristan Glatard. *PLOS ONE 21(12), e0363667 (2026).* [Preprint](https://www.biorxiv.org/content/10.64898/2025.12.22.695524v3.abstract). \\
    <cite-o-meter doi="10.1371/journal.pone.0363667" biorxiv="10.64898/2025.12.22.695524" layout="badge" lazy="true"></cite-o-meter>
-2. **[Fuzzy PyTorch: Rapid Numerical Variability Evaluation for Deep Learning Models](https://openreview.net/pdf?id=0ogq232VGP)** \\
+3. **[Fuzzy PyTorch: Rapid Numerical Variability Evaluation for Deep Learning Models](https://openreview.net/pdf?id=0ogq232VGP)** \\
 Inés Gonzalez Pepe, Hiba Akhaddar, Tristan Glatard, **Yohan Chatelain**. *Transactions on Machine Learning Research (2026)*. \\
    <cite-o-meter arxiv="2605.25991" layout="badge" lazy="true"></cite-o-meter>
-3. **[The practical impact of numerical variability on structural MRI measures of Parkinson's disease](https://doi.org/10.1038/s41598-026-64679-2)** \\
+4. **[The practical impact of numerical variability on structural MRI measures of Parkinson's disease](https://doi.org/10.1038/s41598-026-64679-2)** \\
 **Yohan Chatelain**, Andrzej Sokolowski, Madeleine Sharp, Jean-Baptiste Poline, Tristan Glatard. *Scientific Reports (2026)*. \\
    <cite-o-meter doi="10.1038/s41598-026-64679-2" layout="badge" lazy="true"></cite-o-meter>
-4. **[Open-source platforms to investigate analytical flexibility in neuroimaging.](https://direct.mit.edu/imag/article/doi/10.1162/IMAG.a.79/131499)** \\
+5. **[Open-source platforms to investigate analytical flexibility in neuroimaging.](https://direct.mit.edu/imag/article/doi/10.1162/IMAG.a.79/131499)** \\
 Sanz-Robinson, Jacob, Michelle Wang, Brent McPherson, **Yohan Chatelain**, David Kennedy, Tristan Glatard, and Jean-Baptiste Poline. *Imaging Neuroscience (2025)*. \\
    <cite-o-meter doi="10.1162/imag.a.79" layout="badge" lazy="true"></cite-o-meter>
-5. **[An analysis of performance bottlenecks in MRI preprocessing](https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giae098/8063371)** \\
+6. **[An analysis of performance bottlenecks in MRI preprocessing](https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giae098/8063371)** \\
 Mathieu Dugre, **Yohan Chatelain**, Tristan Glatard. *GigaScience 14 (2025): giae098.*. \\
    <cite-o-meter doi="10.1093/gigascience/giae098" layout="badge" lazy="true"></cite-o-meter>
-6. **[A numerical variability approach to results stability tests and its application to neuroimaging](https://arxiv.org/pdf/2307.01373.pdf)** \\
+7. **[A numerical variability approach to results stability tests and its application to neuroimaging](https://arxiv.org/pdf/2307.01373.pdf)** \\
 **Yohan Chatelain**,  Loïc Tetrel, Christopher J Markiewicz, Mathias Goncalves, Gregory Kiar, Oscar Esteban, Pierre Bellec, Tristan Glatard.
 *IEEE Transactions on Computers 74(1), 200–209 (January 2025; accepted in 2024).* \\
    <cite-o-meter doi="10.1109/tc.2024.3475586" arxiv="2307.01373" layout="badge" lazy="true"></cite-o-meter>
-7. **[Longitudinal brain structure changes in Parkinson's disease: a replication study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0295069)** \\
+8. **[Longitudinal brain structure changes in Parkinson's disease: a replication study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0295069)** \\
 Andrzej Sokolowski, Nikhil Bhagwat, **Yohan Chatelain**, Mathieu Dugre, Alexandru Hanganu, Oury Monchi, Brent McPherson, Michelle Wang, Jean-Baptiste Poline, Madeleine Sharp, Tristan Glatard.
 *In PLOS ONE (2024)* \\
    <cite-o-meter doi="10.1371/journal.pone.0295069" ads="2024PLoSO..1995069S" layout="badge" lazy="true"></cite-o-meter>
-8. **[Numerical Stability of DeepGOPlus Inference](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10824456/)** \\
+9. **[Numerical Stability of DeepGOPlus Inference](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10824456/)** \\
 Inés Gonzalez Pepe, **Yohan Chatelain**, Gregory Kiar, Tristan Glatard.
 *In PLOS ONE (2024)* \\
    <cite-o-meter doi="10.1371/journal.pone.0296725" ads="2024PLoSO..1996725G" layout="badge" lazy="true"></cite-o-meter>
-9. **[PyTracer: Automatically profiling numerical instabilities in Python](https://arxiv.org/pdf/2112.11508.pdf).** \\
+10. **[PyTracer: Automatically profiling numerical instabilities in Python](https://arxiv.org/pdf/2112.11508.pdf).** \\
  **Yohan Chatelain**, Nigel Yong, Gregory Kiar, Tristan Glatard.
 *IEEE Transactions on Computers (IEEE TC) (2022)* \\
    <cite-o-meter doi="10.1109/tc.2022.3224377" arxiv="2112.11508" layout="badge" lazy="true"></cite-o-meter>
-10. **[Numerical Uncertainty in Analytical Pipelines Lead to Impactful Variability in Brain Networks](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0250755)**. \\
+11. **[Numerical Uncertainty in Analytical Pipelines Lead to Impactful Variability in Brain Networks](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0250755)**. \\
 Gregory Kiar, **Yohan Chatelain**, Pablo de Oliveira Castro, Eric Petit, Ariel Rokem, Gaël Varoquaux, Bratislav Misic, Alan C. Evans, Tristan Glatard.
 *In PLOS ONE (2021).* \\
    <cite-o-meter doi="10.1371/journal.pone.0250755" layout="badge" lazy="true"></cite-o-meter>
-11. **[Data Augmentation Through Monte Carlo Arithmetic Leads to More Generalizable Classification in Connectomics](https://doi.org/10.51628/001c.28328)**. \\
+12. **[Data Augmentation Through Monte Carlo Arithmetic Leads to More Generalizable Classification in Connectomics](https://doi.org/10.51628/001c.28328)**. \\
 Gregory Kiar, **Yohan Chatelain**, Ali Salari, Alan C. Evans, Tristan Glatard.
 *Neurons, Behavior, Data Analysis, and Theory 1 (2021), pp. 1–20.* \\
    <cite-o-meter doi="10.51628/001c.28328" arxiv="2109.09649" layout="badge" lazy="true"></cite-o-meter>
-12. **[Piecewise holistic autotuning of parallel programs with CERE](https://hal.uvsq.fr/hal-01542912/file/2017_CERE_tuning_Concurrency_and_Computation__Practice_and_Experience%20%281%29.pdf)**. \\
+13. **[Piecewise holistic autotuning of parallel programs with CERE](https://hal.uvsq.fr/hal-01542912/file/2017_CERE_tuning_Concurrency_and_Computation__Practice_and_Experience%20%281%29.pdf)**. \\
 Mihail Popov, Chadi Akel, **Yohan Chatelain**, William Jalby, and Pablo de Oliveira Castro.
 *Concurrency and Computation: Practice and Experience, vol. 29, Aug 2017.* \\
    <cite-o-meter doi="10.1002/cpe.4190" layout="badge" lazy="true"></cite-o-meter>
