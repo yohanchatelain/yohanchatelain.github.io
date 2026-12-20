@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T06:17:11.148Z",
+  "generatedAt": "2026-12-20T06:19:23.472Z",
   "papers": {
     "doi:10.1109/arith.2016.31": {
       "title": "Verificarlo: Checking Floating Point Accuracy through Monte Carlo Arithmetic",
@@ -17,11 +17,11 @@
       "oaStatus": "green",
       "citations": 88,
       "influentialCitations": 8,
-      "openAlexCitations": 72,
+      "openAlexCitations": 74,
       "crossrefCitations": 73,
       "dataCiteCitations": null,
       "openCitationsCount": 61,
-      "adsReads": 404,
+      "adsReads": 416,
       "biorxivPdfs": null,
       "biorxivViews": null,
       "plosTotal": null,
@@ -33,19 +33,19 @@
       "githubStars": 107,
       "githubForks": 29,
       "githubDownloads": 50,
-      "githubClones": 378,
+      "githubClones": 250,
       "githubUniqueClones": 114,
-      "githubViews": 168,
-      "githubUniqueViews": 111,
+      "githubViews": 152,
+      "githubUniqueViews": 98,
       "githubRepos": null,
-      "dockerPulls": 5770,
+      "dockerPulls": 5779,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
         "openAlex": {
           "title": "Verificarlo: Checking Floating Point Accuracy through Monte Carlo Arithmetic",
-          "citations": 72,
+          "citations": 74,
           "isOa": true,
           "oaStatus": "green",
           "year": 2016,
@@ -64,11 +64,11 @@
             },
             {
               "year": 2023,
-              "cited_by_count": 8
+              "cited_by_count": 9
             },
             {
               "year": 2022,
-              "cited_by_count": 7
+              "cited_by_count": 8
             },
             {
               "year": 2021,
@@ -102,7 +102,7 @@
         },
         "ads": {
           "title": "Verificarlo: Checking Floating Point Accuracy through Monte Carlo Arithmetic",
-          "recentReads": 404,
+          "recentReads": 416,
           "citations": 19,
           "bibcode": "2016arit.conf...17D",
           "url": "https://ui.adsabs.harvard.edu/abs/2016arit.conf...17D/metrics"
@@ -117,15 +117,15 @@
           "stars": 107,
           "forks": 29,
           "downloads": 50,
-          "clones": 378,
+          "clones": 250,
           "uniqueClones": 114,
-          "views": 168,
-          "uniqueViews": 111,
+          "views": 152,
+          "uniqueViews": 98,
           "url": "https://github.com/verificarlo/verificarlo"
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5770,
+          "pulls": 5779,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
@@ -147,11 +147,11 @@
       "oaStatus": "green",
       "citations": 88,
       "influentialCitations": 8,
-      "openAlexCitations": 72,
+      "openAlexCitations": 74,
       "crossrefCitations": 73,
       "dataCiteCitations": null,
       "openCitationsCount": 61,
-      "adsReads": 404,
+      "adsReads": 416,
       "biorxivPdfs": null,
       "biorxivViews": null,
       "plosTotal": null,
@@ -163,19 +163,19 @@
       "githubStars": 107,
       "githubForks": 29,
       "githubDownloads": 50,
-      "githubClones": 378,
+      "githubClones": 250,
       "githubUniqueClones": 114,
-      "githubViews": 168,
-      "githubUniqueViews": 111,
+      "githubViews": 152,
+      "githubUniqueViews": 98,
       "githubRepos": null,
-      "dockerPulls": 5770,
+      "dockerPulls": 5779,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
         "openAlex": {
           "title": "Verificarlo: Checking Floating Point Accuracy through Monte Carlo Arithmetic",
-          "citations": 72,
+          "citations": 74,
           "isOa": true,
           "oaStatus": "green",
           "year": 2016,
@@ -194,11 +194,11 @@
             },
             {
               "year": 2023,
-              "cited_by_count": 8
+              "cited_by_count": 9
             },
             {
               "year": 2022,
-              "cited_by_count": 7
+              "cited_by_count": 8
             },
             {
               "year": 2021,
@@ -232,7 +232,7 @@
         },
         "ads": {
           "title": "Verificarlo: Checking Floating Point Accuracy through Monte Carlo Arithmetic",
-          "recentReads": 404,
+          "recentReads": 416,
           "citations": 19,
           "bibcode": "2016arit.conf...17D",
           "url": "https://ui.adsabs.harvard.edu/abs/2016arit.conf...17D/metrics"
@@ -247,15 +247,15 @@
           "stars": 107,
           "forks": 29,
           "downloads": 50,
-          "clones": 378,
+          "clones": 250,
           "uniqueClones": 114,
-          "views": 168,
-          "uniqueViews": 111,
+          "views": 152,
+          "uniqueViews": 98,
           "url": "https://github.com/verificarlo/verificarlo"
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5770,
+          "pulls": 5779,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
@@ -277,11 +277,11 @@
       "oaStatus": "green",
       "citations": 88,
       "influentialCitations": 8,
-      "openAlexCitations": 72,
+      "openAlexCitations": 74,
       "crossrefCitations": 73,
       "dataCiteCitations": null,
       "openCitationsCount": 61,
-      "adsReads": 404,
+      "adsReads": 416,
       "biorxivPdfs": null,
       "biorxivViews": null,
       "plosTotal": null,
@@ -293,19 +293,19 @@
       "githubStars": 107,
       "githubForks": 29,
       "githubDownloads": 50,
-      "githubClones": 378,
+      "githubClones": 250,
       "githubUniqueClones": 114,
-      "githubViews": 168,
-      "githubUniqueViews": 111,
+      "githubViews": 152,
+      "githubUniqueViews": 98,
       "githubRepos": null,
-      "dockerPulls": 5770,
+      "dockerPulls": 5779,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
         "openAlex": {
           "title": "Verificarlo: Checking Floating Point Accuracy through Monte Carlo Arithmetic",
-          "citations": 72,
+          "citations": 74,
           "isOa": true,
           "oaStatus": "green",
           "year": 2016,
@@ -324,11 +324,11 @@
             },
             {
               "year": 2023,
-              "cited_by_count": 8
+              "cited_by_count": 9
             },
             {
               "year": 2022,
-              "cited_by_count": 7
+              "cited_by_count": 8
             },
             {
               "year": 2021,
@@ -362,7 +362,7 @@
         },
         "ads": {
           "title": "Verificarlo: Checking Floating Point Accuracy through Monte Carlo Arithmetic",
-          "recentReads": 404,
+          "recentReads": 416,
           "citations": 19,
           "bibcode": "2016arit.conf...17D",
           "url": "https://ui.adsabs.harvard.edu/abs/2016arit.conf...17D/metrics"
@@ -377,15 +377,15 @@
           "stars": 107,
           "forks": 29,
           "downloads": 50,
-          "clones": 378,
+          "clones": 250,
           "uniqueClones": 114,
-          "views": 168,
-          "uniqueViews": 111,
+          "views": 152,
+          "uniqueViews": 98,
           "url": "https://github.com/verificarlo/verificarlo"
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5770,
+          "pulls": 5779,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
@@ -423,8 +423,8 @@
       "githubStars": 3,
       "githubForks": 2,
       "githubDownloads": 13,
-      "githubClones": 32,
-      "githubUniqueClones": 31,
+      "githubClones": 37,
+      "githubUniqueClones": 36,
       "githubViews": 11,
       "githubUniqueViews": 7,
       "githubRepos": null,
@@ -439,8 +439,8 @@
           "stars": 3,
           "forks": 2,
           "downloads": 13,
-          "clones": 32,
-          "uniqueClones": 31,
+          "clones": 37,
+          "uniqueClones": 36,
           "views": 11,
           "uniqueViews": 7,
           "url": "https://github.com/verificarlo/prism"
@@ -481,8 +481,8 @@
       "githubDownloads": null,
       "githubClones": 109,
       "githubUniqueClones": 107,
-      "githubViews": 57,
-      "githubUniqueViews": 34,
+      "githubViews": 59,
+      "githubUniqueViews": 36,
       "githubRepos": 20,
       "dockerPulls": null,
       "pypiDownloads": null,
@@ -498,8 +498,8 @@
           "downloads": 0,
           "clones": 109,
           "uniqueClones": 107,
-          "views": 57,
-          "uniqueViews": 34,
+          "views": 59,
+          "uniqueViews": 36,
           "url": "https://github.com/interflop"
         }
       }
@@ -520,7 +520,7 @@
       "oaStatus": "green",
       "citations": 17,
       "influentialCitations": 0,
-      "openAlexCitations": 15,
+      "openAlexCitations": 16,
       "crossrefCitations": 6,
       "dataCiteCitations": null,
       "openCitationsCount": 6,
@@ -536,19 +536,19 @@
       "githubStars": 5,
       "githubForks": 3,
       "githubDownloads": null,
-      "githubClones": 111,
-      "githubUniqueClones": 61,
-      "githubViews": 30,
-      "githubUniqueViews": 21,
+      "githubClones": 114,
+      "githubUniqueClones": 64,
+      "githubViews": 27,
+      "githubUniqueViews": 18,
       "githubRepos": null,
       "dockerPulls": null,
       "pypiDownloads": 2359,
-      "pypiMonthly": 434,
+      "pypiMonthly": 435,
       "npmDownloads": null,
       "sources": {
         "openAlex": {
           "title": "Confidence Intervals for Stochastic Arithmetic",
-          "citations": 15,
+          "citations": 16,
           "isOa": true,
           "oaStatus": "green",
           "year": 2021,
@@ -563,7 +563,7 @@
             },
             {
               "year": 2023,
-              "cited_by_count": 3
+              "cited_by_count": 4
             },
             {
               "year": 2022,
@@ -603,16 +603,16 @@
           "stars": 5,
           "forks": 3,
           "downloads": 0,
-          "clones": 111,
-          "uniqueClones": 61,
-          "views": 30,
-          "uniqueViews": 21,
+          "clones": 114,
+          "uniqueClones": 64,
+          "views": 27,
+          "uniqueViews": 18,
           "url": "https://github.com/verificarlo/significantdigits"
         },
         "pypi": {
           "title": "significantdigits",
-          "downloads": 2334,
-          "monthlyDownloads": 434,
+          "downloads": 2332,
+          "monthlyDownloads": 435,
           "url": "https://pypi.org/project/significantdigits/"
         }
       }
@@ -633,7 +633,7 @@
       "oaStatus": "green",
       "citations": 17,
       "influentialCitations": 0,
-      "openAlexCitations": 15,
+      "openAlexCitations": 16,
       "crossrefCitations": 6,
       "dataCiteCitations": null,
       "openCitationsCount": 6,
@@ -649,19 +649,19 @@
       "githubStars": 5,
       "githubForks": 3,
       "githubDownloads": null,
-      "githubClones": 111,
-      "githubUniqueClones": 61,
-      "githubViews": 30,
-      "githubUniqueViews": 21,
+      "githubClones": 114,
+      "githubUniqueClones": 64,
+      "githubViews": 27,
+      "githubUniqueViews": 18,
       "githubRepos": null,
       "dockerPulls": null,
       "pypiDownloads": 2359,
-      "pypiMonthly": 434,
+      "pypiMonthly": 435,
       "npmDownloads": null,
       "sources": {
         "openAlex": {
           "title": "Confidence Intervals for Stochastic Arithmetic",
-          "citations": 15,
+          "citations": 16,
           "isOa": true,
           "oaStatus": "green",
           "year": 2021,
@@ -676,7 +676,7 @@
             },
             {
               "year": 2023,
-              "cited_by_count": 3
+              "cited_by_count": 4
             },
             {
               "year": 2022,
@@ -716,16 +716,16 @@
           "stars": 5,
           "forks": 3,
           "downloads": 0,
-          "clones": 111,
-          "uniqueClones": 61,
-          "views": 30,
-          "uniqueViews": 21,
+          "clones": 114,
+          "uniqueClones": 64,
+          "views": 27,
+          "uniqueViews": 18,
           "url": "https://github.com/verificarlo/significantdigits"
         },
         "pypi": {
           "title": "significantdigits",
-          "downloads": 2334,
-          "monthlyDownloads": 434,
+          "downloads": 2332,
+          "monthlyDownloads": 435,
           "url": "https://pypi.org/project/significantdigits/"
         }
       }
@@ -746,7 +746,7 @@
       "oaStatus": "green",
       "citations": 17,
       "influentialCitations": 0,
-      "openAlexCitations": 15,
+      "openAlexCitations": 16,
       "crossrefCitations": 6,
       "dataCiteCitations": null,
       "openCitationsCount": 6,
@@ -762,19 +762,19 @@
       "githubStars": 5,
       "githubForks": 3,
       "githubDownloads": null,
-      "githubClones": 111,
-      "githubUniqueClones": 61,
-      "githubViews": 30,
-      "githubUniqueViews": 21,
+      "githubClones": 114,
+      "githubUniqueClones": 64,
+      "githubViews": 27,
+      "githubUniqueViews": 18,
       "githubRepos": null,
       "dockerPulls": null,
       "pypiDownloads": 2359,
-      "pypiMonthly": 434,
+      "pypiMonthly": 435,
       "npmDownloads": null,
       "sources": {
         "openAlex": {
           "title": "Confidence Intervals for Stochastic Arithmetic",
-          "citations": 15,
+          "citations": 16,
           "isOa": true,
           "oaStatus": "green",
           "year": 2021,
@@ -789,7 +789,7 @@
             },
             {
               "year": 2023,
-              "cited_by_count": 3
+              "cited_by_count": 4
             },
             {
               "year": 2022,
@@ -829,16 +829,16 @@
           "stars": 5,
           "forks": 3,
           "downloads": 0,
-          "clones": 111,
-          "uniqueClones": 61,
-          "views": 30,
-          "uniqueViews": 21,
+          "clones": 114,
+          "uniqueClones": 64,
+          "views": 27,
+          "uniqueViews": 18,
           "url": "https://github.com/verificarlo/significantdigits"
         },
         "pypi": {
           "title": "significantdigits",
-          "downloads": 2334,
-          "monthlyDownloads": 434,
+          "downloads": 2332,
+          "monthlyDownloads": 435,
           "url": "https://pypi.org/project/significantdigits/"
         }
       }
@@ -1013,9 +1013,9 @@
       "influentialCitations": 0,
       "openAlexCitations": 4,
       "crossrefCitations": null,
-      "dataCiteCitations": null,
+      "dataCiteCitations": 0,
       "openCitationsCount": null,
-      "adsReads": 330,
+      "adsReads": 329,
       "biorxivPdfs": null,
       "biorxivViews": null,
       "plosTotal": null,
@@ -1037,13 +1037,6 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "Fuzzy PyTorch: Rapid Numerical Variability Evaluation for Deep Learning Models",
-          "citations": 3,
-          "influentialCitations": 0,
-          "year": 2026,
-          "url": "https://www.semanticscholar.org/paper/8748521de020743bc41b2dfebe38aff855dedd57"
-        },
         "openAlex": {
           "title": "Fuzzy PyTorch: Rapid Numerical Variability Evaluation for Deep Learning Models",
           "citations": 4,
@@ -1064,10 +1057,17 @@
         },
         "ads": {
           "title": "Fuzzy PyTorch: Rapid Numerical Variability Evaluation for Deep Learning Models",
-          "recentReads": 330,
+          "recentReads": 329,
           "citations": 1,
           "bibcode": "2026arXiv260525991G",
           "url": "https://ui.adsabs.harvard.edu/abs/2026arXiv260525991G/metrics"
+        },
+        "dataCite": {
+          "title": "Fuzzy PyTorch: Rapid Numerical Variability Evaluation for Deep Learning Models",
+          "citations": 0,
+          "views": 0,
+          "downloads": 0,
+          "url": "https://arxiv.org/abs/2605.25991"
         }
       }
     },
@@ -1089,9 +1089,9 @@
       "influentialCitations": 0,
       "openAlexCitations": 4,
       "crossrefCitations": null,
-      "dataCiteCitations": null,
+      "dataCiteCitations": 0,
       "openCitationsCount": null,
-      "adsReads": 330,
+      "adsReads": 329,
       "biorxivPdfs": null,
       "biorxivViews": null,
       "plosTotal": null,
@@ -1103,23 +1103,16 @@
       "githubStars": 1,
       "githubForks": 3,
       "githubDownloads": null,
-      "githubClones": 26,
-      "githubUniqueClones": 18,
-      "githubViews": 6,
-      "githubUniqueViews": 5,
+      "githubClones": 22,
+      "githubUniqueClones": 16,
+      "githubViews": 9,
+      "githubUniqueViews": 8,
       "githubRepos": null,
       "dockerPulls": null,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "Fuzzy PyTorch: Rapid Numerical Variability Evaluation for Deep Learning Models",
-          "citations": 3,
-          "influentialCitations": 0,
-          "year": 2026,
-          "url": "https://www.semanticscholar.org/paper/8748521de020743bc41b2dfebe38aff855dedd57"
-        },
         "openAlex": {
           "title": "Fuzzy PyTorch: Rapid Numerical Variability Evaluation for Deep Learning Models",
           "citations": 4,
@@ -1140,10 +1133,17 @@
         },
         "ads": {
           "title": "Fuzzy PyTorch: Rapid Numerical Variability Evaluation for Deep Learning Models",
-          "recentReads": 330,
+          "recentReads": 329,
           "citations": 1,
           "bibcode": "2026arXiv260525991G",
           "url": "https://ui.adsabs.harvard.edu/abs/2026arXiv260525991G/metrics"
+        },
+        "dataCite": {
+          "title": "Fuzzy PyTorch: Rapid Numerical Variability Evaluation for Deep Learning Models",
+          "citations": 0,
+          "views": 0,
+          "downloads": 0,
+          "url": "https://arxiv.org/abs/2605.25991"
         },
         "github": {
           "title": "big-data-lab-team/fuzzy-pytorch",
@@ -1151,10 +1151,10 @@
           "stars": 1,
           "forks": 3,
           "downloads": 0,
-          "clones": 26,
-          "uniqueClones": 18,
-          "views": 6,
-          "uniqueViews": 5,
+          "clones": 22,
+          "uniqueClones": 16,
+          "views": 9,
+          "uniqueViews": 8,
           "url": "https://github.com/big-data-lab-team/fuzzy-pytorch"
         }
       }
@@ -1173,9 +1173,9 @@
       "publishedDoi": null,
       "isOa": true,
       "oaStatus": "green",
-      "citations": 8,
+      "citations": 9,
       "influentialCitations": 0,
-      "openAlexCitations": 8,
+      "openAlexCitations": 9,
       "crossrefCitations": 2,
       "dataCiteCitations": null,
       "openCitationsCount": 4,
@@ -1210,14 +1210,14 @@
         },
         "openAlex": {
           "title": "PyTracer: Automatically Profiling Numerical Instabilities in Python",
-          "citations": 8,
+          "citations": 9,
           "isOa": true,
           "oaStatus": "green",
           "year": 2022,
           "countsByYear": [
             {
               "year": 2026,
-              "cited_by_count": 3
+              "cited_by_count": 4
             },
             {
               "year": 2025,
@@ -1264,9 +1264,9 @@
       "publishedDoi": null,
       "isOa": true,
       "oaStatus": "green",
-      "citations": 8,
+      "citations": 9,
       "influentialCitations": 0,
-      "openAlexCitations": 8,
+      "openAlexCitations": 9,
       "crossrefCitations": 2,
       "dataCiteCitations": null,
       "openCitationsCount": 4,
@@ -1301,14 +1301,14 @@
         },
         "openAlex": {
           "title": "PyTracer: Automatically Profiling Numerical Instabilities in Python",
-          "citations": 8,
+          "citations": 9,
           "isOa": true,
           "oaStatus": "green",
           "year": 2022,
           "countsByYear": [
             {
               "year": 2026,
-              "cited_by_count": 3
+              "cited_by_count": 4
             },
             {
               "year": 2025,
@@ -1355,9 +1355,9 @@
       "publishedDoi": null,
       "isOa": true,
       "oaStatus": "green",
-      "citations": 8,
+      "citations": 9,
       "influentialCitations": 0,
-      "openAlexCitations": 8,
+      "openAlexCitations": 9,
       "crossrefCitations": 2,
       "dataCiteCitations": null,
       "openCitationsCount": 4,
@@ -1380,19 +1380,19 @@
       "githubRepos": null,
       "dockerPulls": null,
       "pypiDownloads": 308,
-      "pypiMonthly": 49,
+      "pypiMonthly": 48,
       "npmDownloads": null,
       "sources": {
         "openAlex": {
           "title": "PyTracer: Automatically Profiling Numerical Instabilities in Python",
-          "citations": 8,
+          "citations": 9,
           "isOa": true,
           "oaStatus": "green",
           "year": 2022,
           "countsByYear": [
             {
               "year": 2026,
-              "cited_by_count": 3
+              "cited_by_count": 4
             },
             {
               "year": 2025,
@@ -1437,8 +1437,8 @@
         },
         "pypi": {
           "title": "pytracer",
-          "downloads": 232,
-          "monthlyDownloads": 49,
+          "downloads": 229,
+          "monthlyDownloads": 48,
           "url": "https://pypi.org/project/pytracer/"
         }
       }
@@ -1457,9 +1457,9 @@
       "publishedDoi": null,
       "isOa": true,
       "oaStatus": "green",
-      "citations": 8,
+      "citations": 9,
       "influentialCitations": 0,
-      "openAlexCitations": 8,
+      "openAlexCitations": 9,
       "crossrefCitations": 2,
       "dataCiteCitations": null,
       "openCitationsCount": 4,
@@ -1482,19 +1482,19 @@
       "githubRepos": null,
       "dockerPulls": null,
       "pypiDownloads": 308,
-      "pypiMonthly": 49,
+      "pypiMonthly": 48,
       "npmDownloads": null,
       "sources": {
         "openAlex": {
           "title": "PyTracer: Automatically Profiling Numerical Instabilities in Python",
-          "citations": 8,
+          "citations": 9,
           "isOa": true,
           "oaStatus": "green",
           "year": 2022,
           "countsByYear": [
             {
               "year": 2026,
-              "cited_by_count": 3
+              "cited_by_count": 4
             },
             {
               "year": 2025,
@@ -1539,8 +1539,8 @@
         },
         "pypi": {
           "title": "pytracer",
-          "downloads": 232,
-          "monthlyDownloads": 49,
+          "downloads": 229,
+          "monthlyDownloads": 48,
           "url": "https://pypi.org/project/pytracer/"
         }
       }
@@ -1577,12 +1577,12 @@
       "githubStars": 17,
       "githubForks": 16,
       "githubDownloads": null,
-      "githubClones": 156,
-      "githubUniqueClones": 55,
-      "githubViews": 47,
-      "githubUniqueViews": 35,
+      "githubClones": 109,
+      "githubUniqueClones": 50,
+      "githubViews": 53,
+      "githubUniqueViews": 36,
       "githubRepos": null,
-      "dockerPulls": 7847,
+      "dockerPulls": 7851,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -1593,15 +1593,15 @@
           "stars": 17,
           "forks": 16,
           "downloads": 0,
-          "clones": 156,
-          "uniqueClones": 55,
-          "views": 47,
-          "uniqueViews": 35,
+          "clones": 109,
+          "uniqueClones": 50,
+          "views": 53,
+          "uniqueViews": 36,
           "url": "https://github.com/verificarlo/fuzzy"
         },
         "docker": {
           "title": "verificarlo/fuzzy",
-          "pulls": 7847,
+          "pulls": 7851,
           "stars": 0,
           "url": "https://hub.docker.com/r/verificarlo/fuzzy"
         }
@@ -1639,12 +1639,12 @@
       "githubStars": 17,
       "githubForks": 16,
       "githubDownloads": null,
-      "githubClones": 156,
-      "githubUniqueClones": 55,
-      "githubViews": 47,
-      "githubUniqueViews": 35,
+      "githubClones": 109,
+      "githubUniqueClones": 50,
+      "githubViews": 53,
+      "githubUniqueViews": 36,
       "githubRepos": null,
-      "dockerPulls": 7847,
+      "dockerPulls": 7851,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -1655,15 +1655,15 @@
           "stars": 17,
           "forks": 16,
           "downloads": 0,
-          "clones": 156,
-          "uniqueClones": 55,
-          "views": 47,
-          "uniqueViews": 35,
+          "clones": 109,
+          "uniqueClones": 50,
+          "views": 53,
+          "uniqueViews": 36,
           "url": "https://github.com/verificarlo/fuzzy"
         },
         "docker": {
           "title": "verificarlo/fuzzy",
-          "pulls": 7847,
+          "pulls": 7851,
           "stars": 0,
           "url": "https://hub.docker.com/r/verificarlo/fuzzy"
         }
@@ -1701,14 +1701,14 @@
       "githubStars": 21,
       "githubForks": 56,
       "githubDownloads": null,
-      "githubClones": 799,
-      "githubUniqueClones": 32,
+      "githubClones": 796,
+      "githubUniqueClones": 34,
       "githubViews": 18,
       "githubUniqueViews": 16,
       "githubRepos": 19,
       "dockerPulls": null,
       "pypiDownloads": 356,
-      "pypiMonthly": 54,
+      "pypiMonthly": 53,
       "npmDownloads": null,
       "sources": {
         "github": {
@@ -1718,16 +1718,16 @@
           "stars": 21,
           "forks": 56,
           "downloads": 0,
-          "clones": 799,
-          "uniqueClones": 32,
+          "clones": 796,
+          "uniqueClones": 34,
           "views": 18,
           "uniqueViews": 16,
           "url": "https://github.com/LivingPark-MRI"
         },
         "pypi": {
           "title": "livingpark-utils",
-          "downloads": 238,
-          "monthlyDownloads": 54,
+          "downloads": 235,
+          "monthlyDownloads": 53,
           "url": "https://pypi.org/project/livingpark-utils/"
         }
       }
@@ -1764,14 +1764,14 @@
       "githubStars": 21,
       "githubForks": 56,
       "githubDownloads": null,
-      "githubClones": 799,
-      "githubUniqueClones": 32,
+      "githubClones": 796,
+      "githubUniqueClones": 34,
       "githubViews": 18,
       "githubUniqueViews": 16,
       "githubRepos": 19,
       "dockerPulls": null,
       "pypiDownloads": 356,
-      "pypiMonthly": 54,
+      "pypiMonthly": 53,
       "npmDownloads": null,
       "sources": {
         "github": {
@@ -1781,16 +1781,16 @@
           "stars": 21,
           "forks": 56,
           "downloads": 0,
-          "clones": 799,
-          "uniqueClones": 32,
+          "clones": 796,
+          "uniqueClones": 34,
           "views": 18,
           "uniqueViews": 16,
           "url": "https://github.com/LivingPark-MRI"
         },
         "pypi": {
           "title": "livingpark-utils",
-          "downloads": 238,
-          "monthlyDownloads": 54,
+          "downloads": 235,
+          "monthlyDownloads": 53,
           "url": "https://pypi.org/project/livingpark-utils/"
         }
       }
@@ -2079,15 +2079,15 @@
       "githubStars": 0,
       "githubForks": 1,
       "githubDownloads": null,
-      "githubClones": 188,
-      "githubUniqueClones": 83,
+      "githubClones": 207,
+      "githubUniqueClones": 94,
       "githubViews": 3,
       "githubUniqueViews": 1,
       "githubRepos": null,
       "dockerPulls": null,
       "pypiDownloads": null,
       "pypiMonthly": null,
-      "npmDownloads": 467,
+      "npmDownloads": 469,
       "sources": {
         "github": {
           "title": "yohanchatelain/citeometer",
@@ -2095,15 +2095,15 @@
           "stars": 0,
           "forks": 1,
           "downloads": 0,
-          "clones": 188,
-          "uniqueClones": 83,
+          "clones": 207,
+          "uniqueClones": 94,
           "views": 3,
           "uniqueViews": 1,
           "url": "https://github.com/yohanchatelain/citeometer"
         },
         "npm": {
           "title": "citeometer",
-          "downloads": 467,
+          "downloads": 469,
           "url": "https://www.npmjs.com/package/citeometer"
         }
       }
@@ -2140,15 +2140,15 @@
       "githubStars": 0,
       "githubForks": 1,
       "githubDownloads": null,
-      "githubClones": 188,
-      "githubUniqueClones": 83,
+      "githubClones": 207,
+      "githubUniqueClones": 94,
       "githubViews": 3,
       "githubUniqueViews": 1,
       "githubRepos": null,
       "dockerPulls": null,
       "pypiDownloads": null,
       "pypiMonthly": null,
-      "npmDownloads": 467,
+      "npmDownloads": 469,
       "sources": {
         "github": {
           "title": "yohanchatelain/citeometer",
@@ -2156,15 +2156,15 @@
           "stars": 0,
           "forks": 1,
           "downloads": 0,
-          "clones": 188,
-          "uniqueClones": 83,
+          "clones": 207,
+          "uniqueClones": 94,
           "views": 3,
           "uniqueViews": 1,
           "url": "https://github.com/yohanchatelain/citeometer"
         },
         "npm": {
           "title": "citeometer",
-          "downloads": 467,
+          "downloads": 469,
           "url": "https://www.npmjs.com/package/citeometer"
         }
       }
@@ -2262,8 +2262,8 @@
       "adsReads": null,
       "biorxivPdfs": 485,
       "biorxivViews": 916,
-      "plosTotal": 306,
-      "plosPdfs": 121,
+      "plosTotal": 317,
+      "plosPdfs": 128,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -2316,10 +2316,10 @@
           "url": "https://europepmc.org/article/PMC/PMC13838226"
         },
         "plos": {
-          "total": 306,
-          "pdf": 121,
-          "html": 99,
-          "xml": 86,
+          "total": 317,
+          "pdf": 128,
+          "html": 101,
+          "xml": 88,
           "url": "https://doi.org/10.1371/journal.pone.0363667"
         },
         "biorxiv": {
@@ -2367,8 +2367,8 @@
       "adsReads": null,
       "biorxivPdfs": 485,
       "biorxivViews": 916,
-      "plosTotal": 306,
-      "plosPdfs": 121,
+      "plosTotal": 317,
+      "plosPdfs": 128,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -2421,10 +2421,10 @@
           "url": "https://europepmc.org/article/PMC/PMC13838226"
         },
         "plos": {
-          "total": 306,
-          "pdf": 121,
-          "html": 99,
-          "xml": 86,
+          "total": 317,
+          "pdf": 128,
+          "html": 101,
+          "xml": 88,
           "url": "https://doi.org/10.1371/journal.pone.0363667"
         },
         "biorxiv": {
@@ -2491,13 +2491,6 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "The practical impact of numerical variability on structural MRI measures of Parkinson’s disease",
-          "citations": 3,
-          "influentialCitations": 0,
-          "year": 2026,
-          "url": "https://www.semanticscholar.org/paper/db8adeaf1b1116e9b5bab2928ff4963304c6f0f7"
-        },
         "openAlex": {
           "title": "The practical impact of numerical variability on structural MRI measures of Parkinson’s disease",
           "citations": 2,
@@ -2602,6 +2595,12 @@
           "publisher": "MIT Press",
           "url": "https://doi.org/10.1162/imag.a.79"
         },
+        "europePmc": {
+          "title": "Open-source platforms to investigate analytical flexibility in neuroimaging.",
+          "citations": 1,
+          "pmcid": "PMC12330840",
+          "url": "https://europepmc.org/article/PMC/PMC12330840"
+        },
         "ads": {
           "recentReads": null,
           "citations": null,
@@ -2656,13 +2655,6 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "An analysis of performance bottlenecks in MRI preprocessing",
-          "citations": 7,
-          "influentialCitations": 0,
-          "year": 2024,
-          "url": "https://www.semanticscholar.org/paper/a488274db8430d8ba543e510672068e2d3abab9c"
-        },
         "openAlex": {
           "title": "An analysis of performance bottlenecks in MRI preprocessing",
           "citations": 7,
@@ -2897,8 +2889,8 @@
       "adsReads": 0,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2509,
-      "plosPdfs": 1472,
+      "plosTotal": 2521,
+      "plosPdfs": 1480,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -2916,13 +2908,6 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
-          "citations": 12,
-          "influentialCitations": 0,
-          "year": 2023,
-          "url": "https://www.semanticscholar.org/paper/eafe98571ec6ec98e2eaf8a3feab819b7660c57e"
-        },
         "openAlex": {
           "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
           "citations": 15,
@@ -2959,10 +2944,10 @@
           "url": "https://europepmc.org/article/PMC/PMC10830012"
         },
         "plos": {
-          "total": 2509,
-          "pdf": 1472,
-          "html": 743,
-          "xml": 294,
+          "total": 2521,
+          "pdf": 1480,
+          "html": 746,
+          "xml": 295,
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "ads": {
@@ -3001,8 +2986,8 @@
       "adsReads": 0,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2509,
-      "plosPdfs": 1472,
+      "plosTotal": 2521,
+      "plosPdfs": 1480,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -3020,13 +3005,6 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
-          "citations": 12,
-          "influentialCitations": 0,
-          "year": 2023,
-          "url": "https://www.semanticscholar.org/paper/eafe98571ec6ec98e2eaf8a3feab819b7660c57e"
-        },
         "openAlex": {
           "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
           "citations": 15,
@@ -3063,10 +3041,10 @@
           "url": "https://europepmc.org/article/PMC/PMC10830012"
         },
         "plos": {
-          "total": 2509,
-          "pdf": 1472,
-          "html": 743,
-          "xml": 294,
+          "total": 2521,
+          "pdf": 1480,
+          "html": 746,
+          "xml": 295,
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "ads": {
@@ -3096,17 +3074,17 @@
       "publishedDoi": null,
       "isOa": true,
       "oaStatus": "gold",
-      "citations": 4,
+      "citations": 5,
       "influentialCitations": 0,
-      "openAlexCitations": 4,
+      "openAlexCitations": 5,
       "crossrefCitations": 2,
       "dataCiteCitations": null,
       "openCitationsCount": 1,
-      "adsReads": 321,
+      "adsReads": 320,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2156,
-      "plosPdfs": 1456,
+      "plosTotal": 2161,
+      "plosPdfs": 1460,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -3126,14 +3104,14 @@
       "sources": {
         "openAlex": {
           "title": "Numerical stability of DeepGOPlus inference",
-          "citations": 4,
+          "citations": 5,
           "isOa": true,
           "oaStatus": "gold",
           "year": 2024,
           "countsByYear": [
             {
               "year": 2026,
-              "cited_by_count": 1
+              "cited_by_count": 2
             },
             {
               "year": 2025,
@@ -3164,15 +3142,15 @@
           "url": "https://europepmc.org/article/PMC/PMC10824456"
         },
         "plos": {
-          "total": 2156,
-          "pdf": 1456,
+          "total": 2161,
+          "pdf": 1460,
           "html": 362,
-          "xml": 338,
+          "xml": 339,
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "ads": {
           "title": "Numerical stability of DeepGOPlus inference",
-          "recentReads": 321,
+          "recentReads": 320,
           "citations": 3,
           "bibcode": "2024PLoSO..1996725G",
           "url": "https://ui.adsabs.harvard.edu/abs/2024PLoSO..1996725G/metrics"
@@ -3197,17 +3175,17 @@
       "publishedDoi": null,
       "isOa": true,
       "oaStatus": "gold",
-      "citations": 4,
+      "citations": 5,
       "influentialCitations": 0,
-      "openAlexCitations": 4,
+      "openAlexCitations": 5,
       "crossrefCitations": 2,
       "dataCiteCitations": null,
       "openCitationsCount": 1,
-      "adsReads": 321,
+      "adsReads": 320,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2156,
-      "plosPdfs": 1456,
+      "plosTotal": 2161,
+      "plosPdfs": 1460,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -3227,14 +3205,14 @@
       "sources": {
         "openAlex": {
           "title": "Numerical stability of DeepGOPlus inference",
-          "citations": 4,
+          "citations": 5,
           "isOa": true,
           "oaStatus": "gold",
           "year": 2024,
           "countsByYear": [
             {
               "year": 2026,
-              "cited_by_count": 1
+              "cited_by_count": 2
             },
             {
               "year": 2025,
@@ -3265,15 +3243,15 @@
           "url": "https://europepmc.org/article/PMC/PMC10824456"
         },
         "plos": {
-          "total": 2156,
-          "pdf": 1456,
+          "total": 2161,
+          "pdf": 1460,
           "html": 362,
-          "xml": 338,
+          "xml": 339,
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "ads": {
           "title": "Numerical stability of DeepGOPlus inference",
-          "recentReads": 321,
+          "recentReads": 320,
           "citations": 3,
           "bibcode": "2024PLoSO..1996725G",
           "url": "https://ui.adsabs.harvard.edu/abs/2024PLoSO..1996725G/metrics"
@@ -3300,15 +3278,15 @@
       "oaStatus": "gold",
       "citations": 25,
       "influentialCitations": 0,
-      "openAlexCitations": 23,
+      "openAlexCitations": 24,
       "crossrefCitations": 15,
       "dataCiteCitations": null,
       "openCitationsCount": 11,
       "adsReads": 0,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2610,
-      "plosPdfs": 1407,
+      "plosTotal": 2618,
+      "plosPdfs": 1412,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -3328,14 +3306,14 @@
       "sources": {
         "openAlex": {
           "title": "Numerical uncertainty in analytical pipelines lead to impactful variability in brain networks",
-          "citations": 23,
+          "citations": 24,
           "isOa": true,
           "oaStatus": "gold",
           "year": 2021,
           "countsByYear": [
             {
               "year": 2026,
-              "cited_by_count": 5
+              "cited_by_count": 6
             },
             {
               "year": 2025,
@@ -3378,10 +3356,10 @@
           "url": "https://europepmc.org/article/PMC/PMC8559953"
         },
         "plos": {
-          "total": 2610,
-          "pdf": 1407,
+          "total": 2618,
+          "pdf": 1412,
           "html": 539,
-          "xml": 664,
+          "xml": 667,
           "url": "https://doi.org/10.1371/journal.pone.0250755"
         },
         "ads": {
@@ -3700,11 +3678,11 @@
       "publishedDoi": null,
       "isOa": true,
       "oaStatus": "green",
-      "citations": 3,
+      "citations": 4,
       "influentialCitations": 0,
-      "openAlexCitations": 3,
+      "openAlexCitations": 4,
       "crossrefCitations": null,
-      "dataCiteCitations": null,
+      "dataCiteCitations": 0,
       "openCitationsCount": null,
       "adsReads": 307,
       "biorxivPdfs": null,
@@ -3728,16 +3706,23 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
+        "semanticScholar": {
+          "title": "Uncertain but Useful: Leveraging CNN Training Variability into Data Augmentation",
+          "citations": 1,
+          "influentialCitations": 0,
+          "year": 2025,
+          "url": "https://www.semanticscholar.org/paper/8b32b20abcb19862c09d478252f1bc07b8bf3673"
+        },
         "openAlex": {
           "title": "Uncertain but Useful: Leveraging CNN Training Variability into Data Augmentation",
-          "citations": 3,
+          "citations": 4,
           "isOa": true,
           "oaStatus": "green",
           "year": 2025,
           "countsByYear": [
             {
               "year": 2026,
-              "cited_by_count": 3
+              "cited_by_count": 4
             }
           ],
           "url": "https://doi.org/10.48550/arxiv.2509.05238"
@@ -3748,6 +3733,13 @@
           "citations": 1,
           "bibcode": "2025arXiv250905238G",
           "url": "https://ui.adsabs.harvard.edu/abs/2025arXiv250905238G/metrics"
+        },
+        "dataCite": {
+          "title": "Uncertain but Useful: Leveraging CNN Training Variability into Data Augmentation",
+          "citations": 0,
+          "views": 0,
+          "downloads": 0,
+          "url": "https://arxiv.org/abs/2509.05238"
         }
       }
     },
@@ -3793,13 +3785,6 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "Numerical Uncertainty in Linear Registration: An Experimental Study",
-          "citations": 2,
-          "influentialCitations": 0,
-          "year": 2025,
-          "url": "https://www.semanticscholar.org/paper/e02c3a490f13e90ae2c0417acb1b275fe1f8e5d4"
-        },
         "openAlex": {
           "title": "Numerical Uncertainty in Linear Registration: An Experimental Study",
           "citations": 3,
@@ -3876,13 +3861,6 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "Numerical Uncertainty in Linear Registration: An Experimental Study",
-          "citations": 2,
-          "influentialCitations": 0,
-          "year": 2025,
-          "url": "https://www.semanticscholar.org/paper/e02c3a490f13e90ae2c0417acb1b275fe1f8e5d4"
-        },
         "openAlex": {
           "title": "Numerical Uncertainty in Linear Registration: An Experimental Study",
           "citations": 3,
@@ -3931,9 +3909,9 @@
       "publishedDoi": null,
       "isOa": true,
       "oaStatus": "green",
-      "citations": 12,
+      "citations": 13,
       "influentialCitations": 0,
-      "openAlexCitations": 12,
+      "openAlexCitations": 13,
       "crossrefCitations": 7,
       "dataCiteCitations": null,
       "openCitationsCount": 6,
@@ -3959,9 +3937,16 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
+        "semanticScholar": {
+          "title": "The Impact of Hardware Variability on Applications Packaged with Docker and Guix: a Case Study in Neuroimaging",
+          "citations": 10,
+          "influentialCitations": 0,
+          "year": 2024,
+          "url": "https://www.semanticscholar.org/paper/d61a5dc5e222fc9d66b22102092d3cee7967a257"
+        },
         "openAlex": {
           "title": "The Impact of Hardware Variability on Applications Packaged with Docker and Guix: a Case Study in Neuroimaging",
-          "citations": 12,
+          "citations": 13,
           "isOa": true,
           "oaStatus": "green",
           "year": 2024,
@@ -3976,7 +3961,7 @@
             },
             {
               "year": 2024,
-              "cited_by_count": 2
+              "cited_by_count": 3
             }
           ],
           "url": "https://doi.org/10.1145/3641525.3663626"
@@ -4014,9 +3999,9 @@
       "publishedDoi": null,
       "isOa": true,
       "oaStatus": "green",
-      "citations": 8,
+      "citations": 9,
       "influentialCitations": 0,
-      "openAlexCitations": 8,
+      "openAlexCitations": 9,
       "crossrefCitations": 5,
       "dataCiteCitations": null,
       "openCitationsCount": 4,
@@ -4042,23 +4027,16 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "Numerical Uncertainty of Convolutional Neural Networks Inference for Structural Brain MRI Analysis",
-          "citations": 8,
-          "influentialCitations": 0,
-          "year": 2023,
-          "url": "https://www.semanticscholar.org/paper/a159d33d6b19758d6613e487f9467a71c841a3f6"
-        },
         "openAlex": {
           "title": "Numerical Uncertainty of Convolutional Neural Networks Inference for Structural Brain MRI Analysis",
-          "citations": 8,
+          "citations": 9,
           "isOa": true,
           "oaStatus": "green",
           "year": 2023,
           "countsByYear": [
             {
               "year": 2026,
-              "cited_by_count": 3
+              "cited_by_count": 4
             },
             {
               "year": 2025,
@@ -4105,9 +4083,9 @@
       "publishedDoi": null,
       "isOa": true,
       "oaStatus": "green",
-      "citations": 8,
+      "citations": 9,
       "influentialCitations": 0,
-      "openAlexCitations": 8,
+      "openAlexCitations": 9,
       "crossrefCitations": null,
       "dataCiteCitations": 0,
       "openCitationsCount": null,
@@ -4142,14 +4120,14 @@
         },
         "openAlex": {
           "title": "Numerical Uncertainty of Convolutional Neural Networks Inference for Structural Brain MRI Analysis",
-          "citations": 8,
+          "citations": 9,
           "isOa": true,
           "oaStatus": "green",
           "year": 2023,
           "countsByYear": [
             {
               "year": 2026,
-              "cited_by_count": 3
+              "cited_by_count": 4
             },
             {
               "year": 2025,
@@ -4220,6 +4198,13 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
+        "semanticScholar": {
+          "title": "Reproducibility of Tumor Segmentation Outcomes with a Deep Learning Model",
+          "citations": 4,
+          "influentialCitations": 0,
+          "year": 2023,
+          "url": "https://www.semanticscholar.org/paper/412546ac41fd0ff01c6a5eead5251a787d72b54a"
+        },
         "openAlex": {
           "title": "Reproducibility of Tumor Segmentation Outcomes with a Deep Learning Model",
           "citations": 12,
@@ -4456,9 +4441,9 @@
       "publishedDoi": null,
       "isOa": true,
       "oaStatus": "green",
-      "citations": 17,
+      "citations": 18,
       "influentialCitations": 0,
-      "openAlexCitations": 17,
+      "openAlexCitations": 18,
       "crossrefCitations": 10,
       "dataCiteCitations": null,
       "openCitationsCount": 7,
@@ -4484,23 +4469,16 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "Accurate Simulation of Operating System Updates in Neuroimaging Using Monte-Carlo Arithmetic",
-          "citations": 12,
-          "influentialCitations": 0,
-          "year": 2021,
-          "url": "https://www.semanticscholar.org/paper/4940d2a96d8bf2275f327230bfd86c87bb986343"
-        },
         "openAlex": {
           "title": "Accurate Simulation of Operating System Updates in Neuroimaging Using Monte-Carlo Arithmetic",
-          "citations": 17,
+          "citations": 18,
           "isOa": true,
           "oaStatus": "green",
           "year": 2021,
           "countsByYear": [
             {
               "year": 2026,
-              "cited_by_count": 3
+              "cited_by_count": 4
             },
             {
               "year": 2025,
@@ -4559,9 +4537,9 @@
       "publishedDoi": null,
       "isOa": true,
       "oaStatus": "green",
-      "citations": 17,
+      "citations": 18,
       "influentialCitations": 0,
-      "openAlexCitations": 17,
+      "openAlexCitations": 18,
       "crossrefCitations": 10,
       "dataCiteCitations": null,
       "openCitationsCount": 7,
@@ -4587,23 +4565,16 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "Accurate Simulation of Operating System Updates in Neuroimaging Using Monte-Carlo Arithmetic",
-          "citations": 12,
-          "influentialCitations": 0,
-          "year": 2021,
-          "url": "https://www.semanticscholar.org/paper/4940d2a96d8bf2275f327230bfd86c87bb986343"
-        },
         "openAlex": {
           "title": "Accurate Simulation of Operating System Updates in Neuroimaging Using Monte-Carlo Arithmetic",
-          "citations": 17,
+          "citations": 18,
           "isOa": true,
           "oaStatus": "green",
           "year": 2021,
           "countsByYear": [
             {
               "year": 2026,
-              "cited_by_count": 3
+              "cited_by_count": 4
             },
             {
               "year": 2025,
@@ -4662,9 +4633,9 @@
       "publishedDoi": null,
       "isOa": true,
       "oaStatus": "green",
-      "citations": 44,
+      "citations": 45,
       "influentialCitations": 2,
-      "openAlexCitations": 44,
+      "openAlexCitations": 45,
       "crossrefCitations": 27,
       "dataCiteCitations": null,
       "openCitationsCount": 28,
@@ -4699,7 +4670,7 @@
         },
         "openAlex": {
           "title": "Automatic Exploration of Reduced Floating-Point Representations in Iterative Methods",
-          "citations": 44,
+          "citations": 45,
           "isOa": true,
           "oaStatus": "green",
           "year": 2019,
@@ -4718,7 +4689,7 @@
             },
             {
               "year": 2023,
-              "cited_by_count": 6
+              "cited_by_count": 7
             },
             {
               "year": 2022,
@@ -4945,6 +4916,13 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
+        "semanticScholar": {
+          "title": "Untrained Convolutional Neural Networks as Feature Extractors for Structural MRI",
+          "citations": 1,
+          "influentialCitations": 0,
+          "year": 2026,
+          "url": "https://www.semanticscholar.org/paper/e00dc2636837914898957119f309d3f82a7dd215"
+        },
         "openAlex": {
           "title": "Untrained Convolutional Neural Networks as Feature Extractors for Structural MRI",
           "citations": 0,
@@ -5082,7 +5060,7 @@
       "dataCiteCitations": null,
       "openCitationsCount": 3,
       "adsReads": null,
-      "biorxivPdfs": 826,
+      "biorxivPdfs": 828,
       "biorxivViews": 1363,
       "plosTotal": null,
       "plosPdfs": null,
@@ -5135,8 +5113,8 @@
         },
         "biorxiv": {
           "title": "The impact of FreeSurfer versions on structural neuroimaging analyses of Parkinson's disease",
-          "pdfs": null,
-          "views": null,
+          "pdfs": 828,
+          "views": 1363,
           "doi": "10.1101/2024.11.11.623071",
           "publishedDoi": null,
           "versions": 1,
@@ -5170,8 +5148,8 @@
       "dataCiteCitations": null,
       "openCitationsCount": 0,
       "adsReads": null,
-      "biorxivPdfs": 832,
-      "biorxivViews": 2212,
+      "biorxivPdfs": 834,
+      "biorxivViews": 2213,
       "plosTotal": null,
       "plosPdfs": null,
       "zenodoDownloads": null,
@@ -5191,6 +5169,13 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
+        "semanticScholar": {
+          "title": "Predicting Parkinson’s disease progression using MRI-based white matter radiomic biomarker and machine learning: a reproducibility and replicability study",
+          "citations": 1,
+          "influentialCitations": 0,
+          "year": 2023,
+          "url": "https://www.semanticscholar.org/paper/f0cca394d5c5c9bbd3d2d3aea42c547cf6526a84"
+        },
         "openAlex": {
           "title": "Predicting Parkinson’s disease progression using MRI-based white matter radiomic biomarker and machine learning: a reproducibility and replicability study",
           "citations": 1,
@@ -5219,8 +5204,8 @@
         },
         "biorxiv": {
           "title": "Predicting Parkinson's disease progression using MRI-based white matter radiomic biomarker and machine learning: a reproducibility and replicability study",
-          "pdfs": null,
-          "views": null,
+          "pdfs": 834,
+          "views": 2213,
           "doi": "10.1101/2023.05.05.539590",
           "publishedDoi": null,
           "versions": 1,
